@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .topnav {
+            overflow: hidden;
+            background-color: cadetblue;
+        }
+        .topnav a {
+            float: left;
+            color: antiquewhite;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        .topnav a:hover {
+            background-color: cornflowerblue;
+            color: beige;
+        }
+        .topnav a.active {
+            background-color: cyan;
+            color: blanchedalmond;
+        }
+    </style>
+</head>
+<body>
+    <div class="topnav">
+       <a class="active" href="#home">Home</a>
+       <a href="#">About Us</a>
+       <a href="#">Gallery</a>
+       <a href="#">Contact_Us</a>
+    </div>
+
+    <section>
+        <img claas="mySlides" src="https://tse2.mm.bing.net/th/id/OIP.ZOCNaJ8G_MvD2wmbDuLM-wHaE9?w=3872&h=2592&rs=1&pid=ImgDetMain&o=7&rm=3" style="height: 500px;">
+
+        <img claas="mySlides" src="https://tse3.mm.bing.net/th/id/OIP.oOdlBLV1OPv-cO9w3OxfEgHaFj?w=1024&h=768&rs=1&pid=ImgDetMain&o=7&rm=3" style="height: 500px;">
+    </section>
+
+    <script>
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementByClassName("mySlides");
+            for (i=0;  i < x.length; i++) {
+                x[i].style.diplay = "none";
+            }
+            myIndex++;
+            if (myIndex > x.length) {myIndex=1}
+            x[myIndex-1].stye.display = "block";
+            setTimeout(carousel, 3000);
+        }
+    </script>
+
+    <br>
+    <span class="border trans" style="font-size: 40px;">
+        <center>Welcome all to this website.</center>
+    </span>
+    <section class="section section-dark">
+        <h2>Food</h2>
+        <p>Food is any substance consumed by an organism for nutritional support. Food is usually of plant, animal, or fungal origin and contains essential nutrients such as carbohydrates, fats, proteins, vitamins, or minerals. The substance is ingested by an organism and assimilated by the organism's cells to provide energy, maintain life, or support growth. Different species of animals have different feeding behaviours that satisfy the needs of their metabolisms and have evolved to fill specific ecological niches within specific geographical contexts.</p>
+    </section>
+
+    <p>Momo</p>
+    <span class="border trans">
+        Image Two Text
+    </span>
+
+    <p>Momo</p>
+    <p><img src="https://5.imimg.com/data5/SELLER/Default/2022/9/GS/EH/QF/58709124/screenshot-5348-500x500.png" style="width: 170px;height:170px;margin-left: 15px;float: right;">
+        <b>Momo[a][b] is a type of steamed filled dumpling in Tibetan[1] and Nepali cuisine[2] that is also popular in neighbouring Bhutan, Bangladesh and India.[3][4] The majority of Tibetan momo is half-moon in shape like jiaozi, while Nepali momo is normally round like baozi.[5][6] Momo is usually served with a sauce known as achar influenced by the spices and herbs used within many South Asian cuisines. It can also be used in soup, as in jhol momo and mokthuk.</b>
+
+        <hr>
+        <p>Ice-cream
+        </p>
+    </p>
+    <p><img src="https://tse2.mm.bing.net/th/id/OIP.tDvpSSPDEPfRhGBxe2Q6wwHaFj?w=1024&h=768&rs=1&pid=ImgDetMain&o=7&rm=3" style="width: 170px;height:170px;margin-left: 15px;float: right;">
+        <b>Momo is traditionally steamed but can also be deep-fried or pan-fried and cooked in soup. It is usually served with chilli garlic sauce and pickled daikon in Tibet. In Nepal, popular dipping sauces include tomato-based chutneys or sesame or peanut or soybean-based sauces called achar. Sauces can be thick or thin in consistency depending on the eatery.[21]
+
+
+Jhol momo
+Momo may be used in soups. Jhol momo (Nepali: झोल मोमो) is a Nepali soup consisting of momos in a spicy vegetable broth called jhol achar, which contains tomatoes, sesame seeds, chillies, cumin, and coriander. It is commonly eaten in Kathmandu in the winter.[22][23][24] Mokthuk, from Tibet, is a variation of the thukpa soup using small momos.[25]
+</b>
+</body>
+</html>
